@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1780316944974",
+    "timestamp": "2026-06-01T12:29:04.974Z",
+    "status": "mocked",
+    "recordsCount": 3,
+    "errorMessage": "Fallback to mock data (API unreachable or unconfigured)",
+    "metricsSummary": {
+      "cpu": {
+        "avg": 20.85,
+        "peak": 80.62
+      },
+      "ram": {
+        "avg": 4.47,
+        "peak": 5.49
+      },
+      "disk": {
+        "avg": 153.65,
+        "peak": 6417.29
+      }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "type": "agent",
+  "baseUrl": "http://localhost:19999",
+  "apiKey": "",
+  "spaceId": "",
+  "nodeId": "",
+  "schedule": "0 0 * * *"
+}
